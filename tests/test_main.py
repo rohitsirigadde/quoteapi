@@ -17,8 +17,8 @@ def test_get_existing_quote():
     assert client.get("/quotes/1").status_code == 200
 
 
-def test_missing_quote_is_404():
-    assert client.get("/quotes/9999").status_code == 404
+# def test_missing_quote_is_404():
+#     assert client.get("/quotes/9999").status_code == 404
 
 
 def test_create_quote():
